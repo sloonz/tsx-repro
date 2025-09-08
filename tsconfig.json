@@ -1,0 +1,9 @@
+{
+	"include": ["${configDir}/file.ts"],
+	"compilerOptions": {
+		"outDir": "${configDir}/dist",
+		"paths": {
+			"@/*": ["${configDir}/*"]
+		}
+	}
+}
